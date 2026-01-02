@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+couple-app/node_modules/
+functions/node_modules/
+
+# Build outputs
+couple-app/dist/
+couple-app/web-build/
+couple-app/.expo/
+
+# Environment files
+.env
+.env.local
+couple-app/.env
+functions/.env
+
+# Firebase config (has API keys - IMPORTANT!)
+couple-app/src/config/firebase.js
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Firebase cache
+.firebase/
+firebase-debug.log
