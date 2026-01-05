@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "couple-app",
+    "slug": "couple-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "NSLocationWhenInUseUsageDescription": "We need your location to show places near you on the map.",
+      "NSLocationAlwaysAndWhenInUseUsageDescription": "We need your location to show places near you on the map."
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/Coupleapp.png",
+      "name": "Couple's Assistant",
+      "shortName": "Couple App",
+      "description": "Your shared couple's assistant - messages, tasks, calendar, photos, and AI chat",
+      "lang": "en",
+      "backgroundColor": "#FFFFFF",
+      "themeColor": "#FF6B9D",
+      "display": "standalone",
+      "orientation": "portrait",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-web-browser",
+      "expo-secure-store"
+    ]
+  }
+}

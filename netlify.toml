@@ -1,0 +1,10 @@
+[build]
+  command = "cd functions && npm ci --production"
+  functions = "functions"
+  publish = "public"
+
+[functions]
+  node_bundler = "esbuild"
+
+[build.environment]
+  NODE_VERSION = "18"
